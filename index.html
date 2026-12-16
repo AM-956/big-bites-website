@@ -864,9 +864,7 @@
         </div>
         <p class="hire-text">Pick your position to send a quick application &mdash; it goes straight to our inbox. Rather talk in person? Stop by and ask for a manager.</p>
         <div class="hire-actions">
-          <button type="button" class="btn btn-red" onclick="openApply('Servers')">Apply Now &mdash; Servers</button>
-          <button type="button" class="btn btn-red" onclick="openApply('Cooks')">Apply Now &mdash; Cooks</button>
-          <button type="button" class="btn btn-red" onclick="openApply('Bartenders')">Apply Now &mdash; Bartenders</button>
+          <button type="button" class="btn btn-red" onclick="openApply(document.getElementById('applyPosition').value)">Apply Now</button>
         </div>
         <form class="apply-form" id="applyForm" action="https://formsubmit.co/bigbitesweslaco@gmail.com" method="POST" hidden>
           <h3 class="display">Apply &mdash; <span id="applyRoleLabel">Servers</span></h3>
