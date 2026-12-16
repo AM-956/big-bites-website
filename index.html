@@ -385,6 +385,27 @@
         .event-card img { max-width: 320px; margin: 0 auto; }
       }
 
+      /* ---------- Crew ---------- */
+      .crew-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      .crew-tile {
+        background: var(--bg-card);
+        border: 1px solid var(--line);
+        border-top: 4px solid var(--gold);
+        padding: 2rem 1rem 1.2rem;
+        text-align: center;
+      }
+      .crew-tile img { width: 100%; height: auto; display: block; }
+      .crew-tile p { margin: 0.8rem 0 0; color: var(--ink-dim); font-size: 0.9rem; font-weight: 700; }
+      @media (max-width: 640px) {
+        .crew-grid { grid-template-columns: repeat(2, 1fr); }
+      }
+
       /* ---------- Hiring ---------- */
       .hiring { text-align: center; }
       .hire-roles {
@@ -751,12 +772,42 @@
           </div>
         </article>
         <article class="event-card">
+          <img src="images/dj-nights-flyer-v1.jpg" alt="DJ Nights at Big Bites — every Thursday, Friday & Saturday" />
           <div>
             <h3 class="display">DJ Nights</h3>
             <p class="event-when">Every Thursday, Friday &amp; Saturday</p>
             <p>Live DJ spinning all night &mdash; cold drinks, stuffed burgers, and every game on the screens.</p>
           </div>
         </article>
+      </div>
+    </section>
+
+    <!-- Meet the Crew -->
+    <section class="crew" id="crew">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="display">Meet the <span class="accent">Crew</span></h2>
+          <div class="sec-rule"></div>
+          <p class="sec-sub">The crew behind the stuffed burgers.</p>
+        </div>
+        <div class="crew-grid">
+          <div class="crew-tile">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="16" r="7" stroke="#f2b01e" stroke-width="3"/><path d="M10 40c2-8 7-12 14-12s12 4 14 12" stroke="#f2b01e" stroke-width="3" stroke-linecap="round"/></svg>
+            <p>Photo coming soon</p>
+          </div>
+          <div class="crew-tile">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="16" r="7" stroke="#f2b01e" stroke-width="3"/><path d="M10 40c2-8 7-12 14-12s12 4 14 12" stroke="#f2b01e" stroke-width="3" stroke-linecap="round"/></svg>
+            <p>Photo coming soon</p>
+          </div>
+          <div class="crew-tile">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="16" r="7" stroke="#f2b01e" stroke-width="3"/><path d="M10 40c2-8 7-12 14-12s12 4 14 12" stroke="#f2b01e" stroke-width="3" stroke-linecap="round"/></svg>
+            <p>Photo coming soon</p>
+          </div>
+          <div class="crew-tile">
+            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="16" r="7" stroke="#f2b01e" stroke-width="3"/><path d="M10 40c2-8 7-12 14-12s12 4 14 12" stroke="#f2b01e" stroke-width="3" stroke-linecap="round"/></svg>
+            <p>Photo coming soon</p>
+          </div>
+        </div>
       </div>
     </section>
 
