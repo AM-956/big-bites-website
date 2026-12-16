@@ -443,19 +443,6 @@
         letter-spacing: 0.04em;
       }
       .hire-phone a { color: var(--gold-soft); text-decoration: none; }
-      .hire-role.clickable { cursor: pointer; transition: border-color 0.15s ease, transform 0.15s ease; }
-      .hire-role.clickable:hover, .hire-role.clickable:focus-visible { border-color: var(--gold); transform: translateY(-2px); outline: none; }
-      .apply-pill {
-        display: inline-block;
-        margin-top: 0.8rem;
-        background: var(--red);
-        color: #fff;
-        font-weight: 800;
-        font-size: 0.82rem;
-        letter-spacing: 0.04em;
-        padding: 0.45rem 1rem;
-        border-radius: 999px;
-      }
       .apply-form {
         max-width: 560px;
         margin: 1.8rem auto 0;
@@ -862,18 +849,25 @@
           <p class="sec-sub">We&rsquo;re building the opening crew at Big Bites Bar &amp; Restaurant in Weslaco.</p>
         </div>
         <div class="hire-roles">
-          <div class="hire-role clickable" role="button" tabindex="0" onclick="openApply('Servers')" onkeydown="if(event.key==='Enter')openApply('Servers')">
+          <div class="hire-role">
             <div class="role display">Servers</div>
             <p>Front of house &mdash; bring the energy, we&rsquo;ll bring the crowd.</p>
-            <span class="apply-pill">Apply Now</span>
           </div>
-          <div class="hire-role clickable" role="button" tabindex="0" onclick="openApply('Cooks')" onkeydown="if(event.key==='Enter')openApply('Cooks')">
+          <div class="hire-role">
             <div class="role display">Cooks</div>
             <p>Back of house &mdash; stuffed burgers, wings, and the full game-day menu.</p>
-            <span class="apply-pill">Apply Now</span>
+          </div>
+          <div class="hire-role">
+            <div class="role display">Bartenders</div>
+            <p>Behind the bar &mdash; cold drinks and game-day pours.</p>
           </div>
         </div>
-        <p class="hire-text">Tap a position to send a quick application &mdash; it goes straight to our inbox. Rather talk in person? Stop by and ask for a manager.</p>
+        <p class="hire-text">Pick your position to send a quick application &mdash; it goes straight to our inbox. Rather talk in person? Stop by and ask for a manager.</p>
+        <div class="hire-actions">
+          <button type="button" class="btn btn-red" onclick="openApply('Servers')">Apply Now &mdash; Servers</button>
+          <button type="button" class="btn btn-red" onclick="openApply('Cooks')">Apply Now &mdash; Cooks</button>
+          <button type="button" class="btn btn-red" onclick="openApply('Bartenders')">Apply Now &mdash; Bartenders</button>
+        </div>
         <form class="apply-form" id="applyForm" action="https://formsubmit.co/bigbitesweslaco@gmail.com" method="POST" hidden>
           <h3 class="display">Apply &mdash; <span id="applyRoleLabel">Servers</span></h3>
           <input type="hidden" name="_subject" id="applySubject" value="New Big Bites application" />
@@ -893,6 +887,7 @@
             <select name="Position" id="applyPosition" required>
               <option value="Servers">Servers</option>
               <option value="Cooks">Cooks</option>
+              <option value="Bartenders">Bartenders</option>
             </select>
           </label>
           <label>Experience (optional)
